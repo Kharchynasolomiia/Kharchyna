@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Title</title>
+    </head>
+    <body>
+
+<style>
+
+.avatar_container {
+  position: relative;
+  width: 400px;
+  display: inline-block;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.avatar_container .image {
+  opacity: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: .5s ease;
+  backface-visibility: hidden;
+}
+
+.avatar_container .middle {
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.avatar_container:hover .image {
+  opacity: 0.3;
+}
+
+.avatar_container:hover .middle {
+  opacity: 1;
+}
+
+.text {
+    background-color: #4CAF50; 
+  color: white;
+  font-size: 16px;
+  padding: 16px 32px;
+  border-radius: 4px;
+}
+
+
+button {
+  top: 50%;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  min-height: 30px;
+  min-width: 120px;
+  cursor: pointer;
+}
+
+button:active {
+  background-color: orange;
+}
+
+
+div.polaroid {
+  width: 30%;
+  max-width: 340px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2), 0 6px 20px rgba(0,0,0,0.19);
+  margin-bottom: 25px;
+  display: inline-block;
+  margin-right: 16px;
+  border-radius: 4px;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+div.polaroid:hover {
+  opacity: 0.8;
+}
+
+div.polaroid img {
+  width: 100%;
+  display: block;
+}
+
+div.container {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+
+img.paris {
+  width: 300px;
+  display: inline-block;
+  transition: .3s ease;
+}
+
+img.paris:hover {
+  transform: scaleX(-1); 
+}
+
+
+table img.capitals {
+  width: 100%;
+  display: block;
+  max-height: 200px; 
+  object-fit: cover;
+}
+
+.capitals {
+  width: 100%;
+}
+
+.capitals:hover {
+  animation: scale_animation 2s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes scale_animation {
+  from { transform: scale(1); }
+  to   { transform: scale(2); }
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 24px;
+  line-height: 1.4;
+  color: #222;
+}
+
+.section {
+  margin-bottom: 36px;
+}
+</style>
+</head>
+<body>
+
+
+<div class="avatar_container">
+  <img src="pan_president.jfif" alt="Avatar" class="image" style="width:100%">
+  <div class="middle">
+    <div class="text">Пан Зеленський</div>
+  </div>
+</div>
+
+<div class="section">
+  <button>Натисни мене</button>
+</div>
+
+<hr>
+
+
+<div class="polaroid">
+  <img src="o.jfif" alt="5 Terre" style="width:100%">
+  <div class="container">
+    <p>Cinque Terre</p>
+  </div>
+</div>
+
+<div class="polaroid">
+  <img src="a(4).jfif" alt="Northern Lights" style="width:100%">
+  <div class="container">
+    <p>Northern Lights</p>
+  </div>
+</div>
+
+<hr>
+
+<img class="paris" src="images.jfif" alt="Paris">
+
+<hr>
+
+<table border="0" cellspacing="8" cellpadding="0">
+  <tr>
+    <td><img class="capitals" src="4.jfif" alt="Amsterdam" style="width:200px"></td>
+    <td><img class="capitals" src="1.jfif" alt="Berlin" style="width:200px"></td>
+    <td><img class="capitals" src="2.jfif" alt="Helsinki" style="width:200px"></td>
+    <td><img class="capitals" src="3.jfif" alt="Lisbon" style="width:200px"></td>
+  </tr>
+</table>
+
+</body>
+</html>
